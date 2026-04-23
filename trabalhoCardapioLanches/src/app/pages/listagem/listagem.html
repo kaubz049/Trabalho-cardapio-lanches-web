@@ -1,0 +1,12 @@
+<div class="listagem-container">
+  <h2>🍔 Nosso Cardápio</h2>
+  <p>Total de itens no pedido: <strong>{{ pedidoService.getTotal() }}</strong></p>
+  
+  <div class="card-list">
+    <app-card-lanche 
+      *ngFor="let lanche of lanches" 
+      [lanche]="lanche" 
+      (adicionar)="adicionarAoPedido($event)">
+    </app-card-lanche>
+  </div>
+</div>

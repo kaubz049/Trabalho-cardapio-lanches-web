@@ -1,0 +1,15 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 10px;
+  width: 250px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  background-color: #fff;
+}
+h3 { margin-top: 0; color: #d32f2f; }
+.actions { margin-top: 15px; display: flex; justify-content: center; }
+button { padding: 8px 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+.btn-add { background-color: #4caf50; color: white; }
+.btn-remove { background-color: #f44336; color: white; }
+button:hover { opacity: 0.8; }

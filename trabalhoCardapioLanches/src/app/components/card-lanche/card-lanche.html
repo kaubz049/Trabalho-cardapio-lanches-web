@@ -1,0 +1,11 @@
+<div class="card">
+  <h3>{{ lanche.nome }}</h3>
+  <p><strong>Ingredientes:</strong> {{ lanche.ingredientes }}</p>
+  <p><strong>Categoria:</strong> {{ lanche.categoria }}</p>
+  <p><strong>Preço:</strong> R$ {{ lanche.preco.toFixed(2) }}</p>
+  
+  <div class="actions">
+    <button *ngIf="!isRemover" (click)="onAdicionar()" class="btn-add">Adicionar ao Pedido</button>
+    <button *ngIf="isRemover" (click)="onRemover()" class="btn-remove">Remover</button>
+  </div>
+</div>

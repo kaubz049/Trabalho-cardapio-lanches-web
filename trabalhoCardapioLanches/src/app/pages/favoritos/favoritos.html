@@ -1,0 +1,14 @@
+<div class="favoritos-container">
+  <h2>🛒 Seu Pedido</h2>
+  <p *ngIf="pedidoService.getItens().length === 0">Nenhum item selecionado no momento.</p>
+  <p *ngIf="pedidoService.getItens().length > 0">Total de itens: <strong>{{ pedidoService.getTotal() }}</strong></p>
+  
+  <div class="card-list">
+    <app-card-lanche 
+      *ngFor="let lanche of pedidoService.getItens()" 
+      [lanche]="lanche" 
+      [isRemover]="true"
+      (remover)="removerDoPedido($event)">
+    </app-card-lanche>
+  </div>
+</div>
